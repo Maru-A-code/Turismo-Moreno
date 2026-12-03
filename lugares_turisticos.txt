@@ -1,0 +1,40 @@
+LISTA DE LUGARES TURÍSTICOS - MORENO
+Proyecto Turismo-Moreno
+
+1. RESERVA NATURAL MUNICIPAL LOS ROBLES
+   - Ubicación: La Reja
+   - Ideal para: Picnic, senderismo, avistaje de aves
+   - Entrada: Gratuita
+
+2. DIQUE INGENIERO ROGGERO / LAGO SAN FRANCISCO
+   - Ubicación: Límite Moreno - Merlo
+   - Ideal para: Fotos, pesca, paseo en bici
+   - Es el pulmón verde más grande de la zona
+
+3. MUSEO MUNICIPAL AMANCIO ALCORTA
+   - Ubicación: Centro de Moreno
+   - Historia de Moreno desde 1864
+   - Ideal para: Visita cultural
+
+4. PLAZA MARIANO MORENO
+   - Corazón de la ciudad
+   - Ferias artesanales los fines de semana
+
+5. CATEDRAL NUESTRA SEÑORA DEL ROSARIO
+   - Frente a la plaza principal
+   - Patrimonio histórico
+
+6. PARQUE MUNICIPAL FIESTA DEL MATE - PASO DEL REY
+   - Ubicación: Paso del Rey
+   - Eventos y festivales locales
+
+7. ESTANCIA LA QUERENCIA
+   - Turismo rural, asado y folklore
+
+NOTAS PARA EL EQUIPO:
+- [ ] Sacar fotos de cada lugar
+- [ ] Pedir permiso para usar fotos
+- [ ] Agregar horarios actualizados
+
+Equipo: Maru-A-code
+Fecha: 2026
