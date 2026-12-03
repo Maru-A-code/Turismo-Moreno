@@ -1,0 +1,16 @@
+origin_zone,destination_zone,distance_km
+Centro,Centro,1.5
+Centro,Paso del Rey,3.5
+Centro,La Reja / Los Robles,9.5
+Centro,Francisco Álvarez,8.0
+Centro,Trujui,7.5
+Paso del Rey,Paso del Rey,1.5
+Paso del Rey,La Reja / Los Robles,12.0
+Paso del Rey,Francisco Álvarez,11.0
+Paso del Rey,Trujui,9.0
+La Reja / Los Robles,La Reja / Los Robles,2.0
+La Reja / Los Robles,Francisco Álvarez,5.5
+La Reja / Los Robles,Trujui,14.0
+Francisco Álvarez,Francisco Álvarez,2.0
+Francisco Álvarez,Trujui,12.5
+Trujui,Trujui,2.0

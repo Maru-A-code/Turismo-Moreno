@@ -1,0 +1,134 @@
+[
+  {
+    "id": "dique-roggero",
+    "name": "Dique Ing. Roggero",
+    "zone": "La Reja / Los Robles",
+    "category": "plaza",
+    "price_per_person": 0,
+    "description": "Vista panorámica al espejo de agua, senderos costeros y espacio ideal para mate y fotografía.",
+    "buses": "La Perlita Ramal 26 / Ramal 35",
+    "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJLTAp8xGTvJURf_ddR87UitA",
+    "photo_key": "dique-roggero"
+  },
+  {
+    "id": "reserva-los-robles",
+    "name": "Reserva Natural Municipal Los Robles",
+    "zone": "La Reja / Los Robles",
+    "category": "plaza",
+    "price_per_person": 1000,
+    "description": "Bosque protegido con senderos interpretativos, sector de parrillas, laguna y avistaje de aves.",
+    "buses": "La Perlita Ramal 26 (Estación Moreno - Los Robles)",
+    "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJJRCwGKGTvJURcFbDI-bG0qk",
+    "photo_key": "los-robles"
+  },
+  {
+    "id": "plaza-mariano-moreno",
+    "name": "Plaza Mariano Moreno",
+    "zone": "Centro",
+    "category": "plaza",
+    "price_per_person": 0,
+    "description": "Corazón histórico del distrito frente a la Catedral Nuestra Señora del Rosario y ferias artesanales.",
+    "buses": "Todas las líneas de La Perlita (Estación Moreno)",
+    "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ3YghjFaUvJURl0IJAzMHXV8",
+    "photo_key": "plaza-moreno"
+  },
+  {
+    "id": "plaza-bujan",
+    "name": "Plaza Dr. Buján",
+    "zone": "Paso del Rey",
+    "category": "plaza",
+    "price_per_person": 0,
+    "description": "Amplio espacio verde sobre Ruta 7 con anfiteatro, arboleda, pista de salud y eventos culturales.",
+    "buses": "La Perlita Ramales por Ruta 7 / Línea 501",
+    "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJA7hAuwiVvJURs2tD1n59tc0",
+    "photo_key": "plaza-bujan"
+  },
+  {
+    "id": "museo-molina-campos",
+    "name": "Museo Florencio Molina Campos",
+    "zone": "La Reja / Los Robles",
+    "category": "museo",
+    "price_per_person": 2000,
+    "description": "Obras originales, objetos personales y legado gauchesco del célebre pintor argentino en La Reja.",
+    "buses": "La Perlita Ramal 1 / Ramal 26",
+    "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJRcGEyEiUvJURrvBzBG8jIp4",
+    "photo_key": "museo-molina-campos"
+  },
+  {
+    "id": "museo-bellas-artes",
+    "name": "Museo Municipal de Bellas Artes Manuel Belgrano",
+    "zone": "Centro",
+    "category": "museo",
+    "price_per_person": 0,
+    "description": "Muestras permanentes y temporarias de artistas locales y regionales en pleno centro de Moreno.",
+    "buses": "La Perlita (a 4 cuadras de Estación Moreno)",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Museo+Municipal+de+Bellas+Artes+Manuel+Belgrano+Moreno",
+    "photo_key": "museo-bellas-artes"
+  },
+  {
+    "id": "museo-alcorta",
+    "name": "Museo y Archivo Histórico Amancio Alcorta",
+    "zone": "Paso del Rey",
+    "category": "museo",
+    "price_per_person": 0,
+    "description": "Antigua estancia histórica junto al Río Reconquista que conserva la memoria fundacional de Moreno.",
+    "buses": "La Perlita Ramal Paso del Rey / Colectivo 501",
+    "maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJZ-engQGVvJURE1xW-RDaBKs",
+    "photo_key": "museo-alcorta"
+  },
+  {
+    "id": "teatro-marechal",
+    "name": "Teatro Municipal Leopoldo Marechal",
+    "zone": "Centro",
+    "category": "museo",
+    "price_per_person": 1500,
+    "description": "Sala cultural emblemática con obras teatrales, conciertos acústicos y ciclos de cine nacional.",
+    "buses": "La Perlita (zona céntrica Av. Asconapé)",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Teatro+Municipal+Leopoldo+Marechal+Moreno",
+    "photo_key": "teatro-marechal"
+  },
+  {
+    "id": "patio-gastronomico-robles",
+    "name": "Patio Gastronómico y Foodtrucks Los Robles",
+    "zone": "La Reja / Los Robles",
+    "category": "comida",
+    "price_per_person": 6500,
+    "description": "Hamburguesas artesanales, empanadas al disco, licuados y opciones al aire libre rodeados de bosque.",
+    "buses": "La Perlita Ramal 26",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Reserva+Los+Robles+Patio+Gastronomico+Moreno",
+    "photo_key": "patio-robles"
+  },
+  {
+    "id": "bodegon-centro",
+    "name": "Bodegón & Parrilla Tradicional del Centro",
+    "zone": "Centro",
+    "category": "comida",
+    "price_per_person": 9500,
+    "description": "Platos abundantes para compartir, minutas clásicas, pastas caseras y parrillada criolla.",
+    "buses": "La Perlita (zona Estación Moreno)",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurantes+y+Parrillas+Moreno+Centro",
+    "photo_key": "bodegon-centro"
+  },
+  {
+    "id": "merienda-paso-del-rey",
+    "name": "Café & Pastelería Artesanal Frente a Plaza Buján",
+    "zone": "Paso del Rey",
+    "category": "comida",
+    "price_per_person": 4500,
+    "description": "Merienda completa con café de especialidad, medialunas, tostados y tortas caseras.",
+    "buses": "La Perlita Ramales Ruta 7",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Cafeterias+Plaza+Bujan+Paso+del+Rey",
+    "photo_key": "merienda-paso-del-rey"
+  },
+  {
+    "id": "parrilla-francisco-alvarez",
+    "name": "Almacén de Campo y Parrilla Francisco Álvarez",
+    "zone": "Francisco Álvarez",
+    "category": "comida",
+    "price_per_person": 8500,
+    "description": "Ambiente campestre cerca de la estación con empanadas fritas, asado y picadas regionales.",
+    "buses": "La Perlita Ramal Francisco Álvarez / Tren Sarmiento",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Parrillas+Francisco+Alvarez+Moreno",
+    "photo_key": "parrilla-alvarez"
+  }
+]
